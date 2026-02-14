@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi Güerito Christopher 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="musica" loop>
+        <source src="https://www.chosic.com/wp-content/uploads/2021/07/Rainy-Day-Plans.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="pantalla-sobre" class="flex-center">
+        <div class="envelope-wrapper" onclick="abrirSobre()">
+            <img src="sobre_cerrado.png" alt="Sobre con corazón" class="sobre-img">
+            <p class="tap-me">Hola Chris, mi güerito...<br><b>Haz clic para abrir 💌</b></p>
+        </div>
+    </div>
+
+    <div id="pantalla-pregunta" class="flex-center oculto">
+        <h2 class="titulo-centrado">¿Quieres ser mi San Valentín? 💘</h2>
+        <div class="contenedor-gatito">
+            <img id="img-gatito" src="gatito_feliz.gif" alt="Gatito">
+        </div>
+        <p id="mensaje-gatito" class="texto-centrado">¡Dime que sí! ✨</p>
+        <div class="botones-centrados">
+            <button class="btn-si" onclick="aceptar()">¡SÍ! 💕</button>
+            <button id="btn-no" class="btn-no" onclick="rechazar()">No 😿</button>
+        </div>
+    </div>
+
+    <div id="pantalla-postal" class="postal-container oculto">
+        <div class="postal-contenido">
+            <div class="col-izq">
+                <h2 class="titulo-postal">¡No te arrepentirás!</h2>
+                <div class="mensaje-scroll">
+                    <p class="mensaje-amor">
+                        Para el amor de mi vida:<br><br>
+                        Si pudiera elegir un lugar seguro, sería a tu lado. 
+                        Cuanto más tiempo estoy contigo, más te amo.<br><br>
+                        Gracias por hacerme feliz a mí y a mis niños. 
+                        Eres nuestra curita y nuestro Rayito de luz. 🌟
+                    </p>
+                </div>
+                <div class="contador-seccion">
+                    <p>Mi amor por ti comenzó hace...</p>
+                    <div id="contador"></div>
+                </div>
+                <p class="firma">Te quiero mucho Christopher ❤️<br><span>Atte: Yesika</span></p>
+            </div>
+            <div class="col-der">
+                <div class="arbol-wrapper">
+                    <img src="arbol_corazones.png" alt="Árbol de Corazones" class="arbol-img">
+                    <div id="lluvia-corazones"></div>
+                </div>
+                <img src="gatito_feliz.gif" class="gatito-final" alt="Gatito celebrando">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

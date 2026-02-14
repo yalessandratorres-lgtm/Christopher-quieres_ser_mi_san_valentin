@@ -1,0 +1,81 @@
+﻿body {
+    background-color: #fff0f3;
+    margin: 0;
+    font-family: 'Quicksand', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.oculto { display: none !important; }
+
+/* Sobre */
+.sobre-img { width: 250px; cursor: pointer; transition: transform 0.3s; }
+.tap-me { color: #ff4d6d; font-size: 1.2rem; margin-top: 15px; text-align: center; }
+
+/* Pregunta */
+.titulo-centrado { font-family: 'Great Vibes', cursive; font-size: 3rem; color: #c9184a; text-align: center; }
+.contenedor-gatito img { width: 180px; border-radius: 20px; margin: 20px 0; }
+.botones-centrados { display: flex; gap: 20px; justify-content: center; }
+button { padding: 15px 35px; border-radius: 25px; border: none; font-weight: bold; cursor: pointer; }
+.btn-si { background: #ff4d6d; color: white; font-size: 1.2rem; }
+
+/* Postal Final Flexible */
+.postal-container { width: 95%; max-width: 850px; display: flex; justify-content: center; }
+.postal-contenido {
+    background: white;
+    display: flex;
+    flex-direction: row;
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 0 15px 40px rgba(255, 77, 109, 0.2);
+    align-items: center;
+    width: 100%;
+}
+
+.col-izq { flex: 1.2; padding-right: 20px; }
+.col-der { flex: 1; position: relative; text-align: center; }
+
+.mensaje-scroll {
+    max-height: 300px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.mensaje-amor { font-size: 1.15rem; color: #5d4037; line-height: 1.6; }
+.titulo-postal { font-family: 'Great Vibes', cursive; color: #ff4d6d; font-size: 2.5rem; margin-top: 0; }
+.arbol-img { width: 100%; max-width: 300px; }
+
+/* Lluvia de corazones */
+.corazon-caido {
+    position: absolute;
+    color: #ff4d6d;
+    font-size: 20px;
+    animation: caer 3s linear infinite;
+    z-index: 5;
+}
+
+@keyframes caer {
+    0% { transform: translateY(-50px) rotate(0deg); opacity: 0; }
+    50% { opacity: 1; }
+    100% { transform: translateY(300px) rotate(360deg); opacity: 0; }
+}
+
+.firma { font-family: 'Great Vibes', cursive; font-size: 2.2rem; color: #ff4d6d; margin-top: 15px; }
+
+/* Ajuste para Móvil */
+@media (max-width: 650px) {
+    .postal-contenido { flex-direction: column; text-align: center; padding: 20px; }
+    .col-izq { padding-right: 0; order: 2; }
+    .col-der { order: 1; margin-bottom: 20px; }
+    .arbol-img { max-width: 200px; }
+}
